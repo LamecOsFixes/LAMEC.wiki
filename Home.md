@@ -16,6 +16,13 @@ Tramas utilizadas no projecto
 
 0x88 | FrameID (1byte) | AT Command (1byte) | Status (1byte) |  Parameter Value (nbytes - optional)
 
+**status**: 
+* 0x00 : OK;
+* 0x01 : ERROR;
+* 0x02 : invalid command;
+* 0x03 : invalid parameter;
+* 0x04 : Tx Failure;
+
 ### ZigBee Transmit Request (send)
 
 0x10 | FrameID (1byte) | Dest. Address 64bits (8bytes) | Dest. Address 16bits (2bytes) | Broadcast Radius (1byte) | Options (1byte) | RF data (n bytes)
