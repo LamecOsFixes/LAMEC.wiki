@@ -1,5 +1,5 @@
 # Ligação  **USART2 <-> F4**
-**F4 <-> USART**    
+**F4 <-> USART2**    
  GND   <->   GND     
  PA2-TX   <->   RX    
  PA3-RX   <->   TX
